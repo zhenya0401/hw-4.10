@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Робота з таймерами JavaScript</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <h1>Таймери JavaScript</h1>
+
+    <!-- Завдання 1 -->
+    <section>
+        <h2>Завдання 1. Таймер інтервалу</h2>
+        <p id="message">Повідомлення з'являтимуться кожну секунду</p>
+        <button id="startInterval">Запустити таймер</button>
+    </section>
+
+    <!-- Завдання 2 -->
+    <section>
+        <h2>Завдання 2. Анімація елементів</h2>
+        <div class="animation-container">
+            <div class="box"></div>
+            <div class="box"></div>
+            <div class="box"></div>
+        </div>
+        <button id="startAnimation">Запустити анімацію</button>
+    </section>
+
+    <!-- Завдання 3 -->
+    <section>
+        <h2>Завдання 3. Інтерактивна гра</h2>
+        <p>Натискай на кнопку якомога більше разів за 10 секунд!</p>
+        <p>Очки: <span id="score">0</span></p>
+        <p>Кількість натискань: <span id="clicks">0</span></p>
+        <p>Час: <span id="gameTime">10</span> сек.</p>
+        <button id="gameButton">Почати гру</button>
+        <button id="clickTarget" disabled>Натисни мене!</button>
+    </section>
+
+    <!-- Завдання 4 -->
+    <section>
+        <h2>Завдання 4. Контроль часу</h2>
+        <p>Введи час у секундах:</p>
+        <input type="number" id="userTime" min="1" placeholder="Наприклад, 5">
+        <button id="startTimer">Запустити</button>
+        <p id="timerMessage"></p>
+    </section>
+
+    <script src="./script.js"></script>
+</body>
+</html>

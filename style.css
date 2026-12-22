@@ -1,0 +1,88 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #333;
+}
+
+section {
+    background: white;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #444;
+}
+
+button {
+    background: #3678e5;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #245bb5;
+}
+
+button:disabled {
+    background: gray;
+    cursor: not-allowed;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    width: 150px;
+}
+
+.animation-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 25px;
+}
+
+.box {
+    width: 50px;
+    height: 50px;
+    background: #e74c3c;
+    border-radius: 8px;
+}
+
+.box.active {
+    transform: translateY(-15px) scale(1.3);
+    background: #3498db;
+}
+
+#clickTarget {
+    background: #28a745;
+}
+
+#clickTarget:hover {
+    background: #1e7e34;
+}
+
+#score, #clicks {
+    font-weight: bold;
+    color: #3678e5;
+}
+
+#timerMessage {
+    font-weight: bold;
+    color: #28a745;
+}
